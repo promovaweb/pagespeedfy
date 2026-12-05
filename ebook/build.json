@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "version": "1.0.3",
-  "edition": "v1.0.3",
-  "generated_at": "2026-12-05T12:18:41Z",
-  "source_sha256": "cfc717db7be99024b133cf43d9a8b5ebc6fa1a2b0134aa76ae3aa81532c13953",
+  "version": "1.0.4",
+  "edition": "v1.0.4",
+  "generated_at": "2026-12-05T12:42:39Z",
+  "source_sha256": "53c3e3887cb96c190ba096da7bf28e2d0e9d469490432c6c368d445e40df804b",
   "sources": [
     ".ebook/build-ebook.mjs",
     ".ebook/epub.css",
@@ -29,12 +29,12 @@
   ],
   "artifacts": {
     "pdf": {
-      "file": "Pagespeedfy-Guia-do-Usuario-v1.0.3.pdf",
-      "sha256": "1376ee053015ef88e63d8afa09f374f6e9ff7d48833004b213cedbbb0cc3482e"
+      "file": "Pagespeedfy-Guia-do-Usuario-v1.0.4.pdf",
+      "sha256": "be99a3760278c32c4029dfef9a68c1b1b792cdbd1e182179d658245c44ed845d"
     },
     "epub": {
-      "file": "Pagespeedfy-Guia-do-Usuario-v1.0.3.epub",
-      "sha256": "0d92147faaf8ae8cc1e9066fda94f881c3d2d85a89fc5585190a23b7b6d78c2a"
+      "file": "Pagespeedfy-Guia-do-Usuario-v1.0.4.epub",
+      "sha256": "b61a9d23506edc958a2b5b0f419007e57a97cf2da93aeebf23d0ee8360cca842"
     }
   }
 }

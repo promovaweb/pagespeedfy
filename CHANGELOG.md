@@ -5,6 +5,8 @@ projeto segue versionamento semântico e commits convencionais.
 
 ## [Unreleased]
 
+## [1.0.4] - 2026-12-05
+
 - Compatibilidade das skills com Claude Code, Codex e Antigravity CLI, com links locais e instalação explícita nos quatro agentes.
 
 ## [1.0.3] - 2026-11-22
