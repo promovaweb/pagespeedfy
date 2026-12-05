@@ -66,7 +66,7 @@ A skill fica na pasta `skills/` do repositório
 lido pelo `npx skills`. Na raiz do projeto Astro, rode:
 
 ```bash
-npx skills add https://github.com/promovaweb/pagespeedfy
+npx skills add https://github.com/promovaweb/pagespeedfy -a claude-code -a codex -a antigravity-cli -a opencode
 ```
 
 O comando baixa a skill `pagespeedfy-otimizar-pagina` do GitHub, pergunta para
@@ -102,5 +102,5 @@ Quem usa o binário da release baixa o arquivo novo e substitui o antigo. Para
 atualizar a skill no projeto, rode de novo:
 
 ```bash
-npx skills add https://github.com/promovaweb/pagespeedfy
+npx skills add https://github.com/promovaweb/pagespeedfy -a claude-code -a codex -a antigravity-cli -a opencode
 ```

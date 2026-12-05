@@ -2,8 +2,8 @@
   "schema_version": 1,
   "version": "1.0.3",
   "edition": "v1.0.3",
-  "generated_at": "2026-11-23T01:50:36Z",
-  "source_sha256": "be53e99ef12f8ce4543d866d0fee7325f8e5da165e73f0de980b5e76f63a544d",
+  "generated_at": "2026-12-05T12:18:41Z",
+  "source_sha256": "cfc717db7be99024b133cf43d9a8b5ebc6fa1a2b0134aa76ae3aa81532c13953",
   "sources": [
     ".ebook/build-ebook.mjs",
     ".ebook/epub.css",
@@ -30,11 +30,11 @@
   "artifacts": {
     "pdf": {
       "file": "Pagespeedfy-Guia-do-Usuario-v1.0.3.pdf",
-      "sha256": "08097064e0ab36d01d22faea359980c5562ff2033985c6d9555c0ec842bcfe17"
+      "sha256": "1376ee053015ef88e63d8afa09f374f6e9ff7d48833004b213cedbbb0cc3482e"
     },
     "epub": {
       "file": "Pagespeedfy-Guia-do-Usuario-v1.0.3.epub",
-      "sha256": "46461c808cf5998969aed08adee85cb17d48a2b4c066a41d815dedc6652b396a"
+      "sha256": "0d92147faaf8ae8cc1e9066fda94f881c3d2d85a89fc5585190a23b7b6d78c2a"
     }
   }
 }

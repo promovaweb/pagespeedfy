@@ -102,7 +102,7 @@ Quem baixou o binário troca o arquivo pela versão nova da release.
 Na raiz do projeto:
 
 ```bash
-npx skills add promovaweb/pagespeedfy
+npx skills add promovaweb/pagespeedfy -a claude-code -a codex -a antigravity-cli -a opencode
 ```
 
 O comando lê a pasta `skills/` do repositório

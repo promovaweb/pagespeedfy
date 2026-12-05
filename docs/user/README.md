@@ -15,7 +15,7 @@ entre a medição de antes e a de depois.
 
 ```bash
 npm install -g @promovaweb/pagespeedfy
-npx skills add https://github.com/promovaweb/pagespeedfy
+npx skills add https://github.com/promovaweb/pagespeedfy -a claude-code -a codex -a antigravity-cli -a opencode
 pagespeedfy credentials set pagespeed.api_key
 ```
 

@@ -9,7 +9,7 @@ aberto no agente.
 Na raiz do projeto Astro, instale a skill direto do repositório no GitHub:
 
 ```bash
-npx skills add https://github.com/promovaweb/pagespeedfy
+npx skills add https://github.com/promovaweb/pagespeedfy -a claude-code -a codex -a antigravity-cli -a opencode
 ```
 
 O `npx skills` lê a pasta `skills/` do repositório e instala a skill nos

@@ -3,6 +3,10 @@
 Todas as mudanças relevantes do Pagespeedfy são registradas neste arquivo. O
 projeto segue versionamento semântico e commits convencionais.
 
+## [Unreleased]
+
+- Compatibilidade das skills com Claude Code, Codex e Antigravity CLI, com links locais e instalação explícita nos quatro agentes.
+
 ## [1.0.3] - 2026-11-22
 
 - Atualiza a identidade visual do projeto e sua apresentação no README.
