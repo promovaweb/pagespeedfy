@@ -5,6 +5,13 @@ projeto segue versionamento semântico e commits convencionais.
 
 ## [Unreleased]
 
+## [1.0.5] - 2026-12-31
+
+### Alterado
+
+- O README ganha a seção "Apoio", com as empresas que apoiam a Promovaweb:
+  StayCloud e Orkesio.
+
 ## [1.0.4] - 2026-12-05
 
 - Compatibilidade das skills com Claude Code, Codex e Antigravity CLI, com links locais e instalação explícita nos quatro agentes.
